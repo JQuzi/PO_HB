@@ -38,7 +38,7 @@ noBtn.addEventListener("mouseover", () => {
 //click yes button
 
 yesBtn.addEventListener("click", () => {
-  title.textContent = "Yippeeee!";
+  title.textContent = "Пепе фатафаааааа";
 
   catImg.src = "cat_dance.gif";
 
